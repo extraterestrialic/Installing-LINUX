@@ -211,7 +211,7 @@ efibootmgr --create --disk /dev/sdb --part 2 --label "Arch Linux (sdb)" --loader
 efibootmgr -v
 ```
 
-*Демонстрация этапа:* **`part1.gif`**
+*Демонстрация этапа:* **`05_efibootmgr.png`**
 
 **Результат (вывод `efibootmgr -v`):**
 ```text
@@ -244,7 +244,7 @@ Boot0004* Arch Linux (sda)	HD(2,GPT,4b1c8209-31d9-4b8b-9388-2717838cf5f3,0x1000,
 cat /proc/mdstat
 ```
 
-*Демонстрация этапа:* **`part2.gif`**
+*Демонстрация этапа:* **`06_degraded.png`**
 
 **Результат:**
 ```text
@@ -267,7 +267,7 @@ mdadm /dev/md0 --add /dev/sda3
 cat /proc/mdstat
 ```
 
-*Демонстрация этапа:* **`part3.gif`**
+*Демонстрация этапа:* **`07_recovery.png`**
 
 **Результат:**
 Команда `cat /proc/mdstat` фиксирует процесс ресинхронизации (`recovery`), после чего массив возвращается в полностью исправное состояние `[UU]`.
